@@ -1,16 +1,42 @@
-## Hi there 👋
+# Olá, eu sou a Lívia Dias 👋
 
-<!--
-**liviadiaxx/liviadiaxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas na FTEC
 
-Here are some ideas to get you started:
+💻 Desenvolvedora Back-end em formação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Formada pelo Bootcamp Full Stack JavaScript da Generation Brasil
+
+🐍 Atualmente estudando Python
+
+## Tecnologias
+
+- Python
+- JavaScript
+- TypeScript
+- Node.js
+- NestJS
+- MySQL
+- SQL
+- Git
+- GitHub
+
+## Objetivo
+
+Busco uma oportunidade de estágio ou posição júnior para desenvolver experiência prática e contribuir com soluções de software.
+
+## Projetos em destaque
+
+📌 CRMed - Sistema de gerenciamento para clínica médica
+
+📌 Blog Pessoal API - Backend com NestJS
+
+📌 Projeto Conta Bancária - Programação Orientada a Objetos
+
+📌 Projeto Banco de Dados - SQL e MySQL
+
+## Contato
+
+📧 livia.dias3012@gmail.com
+
+💼 LinkedIn:
+www.linkedin.com/in/lívia-dias-xavier-dev
