@@ -1,4 +1,4 @@
-# Olá, eu sou a Lívia Dias 👋
+# Olá, eu sou a Lívia Dias 
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas na FTEC
 
